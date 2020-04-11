@@ -1,0 +1,1 @@
+En el ETS de seguridad te piden cifrar a mano 😭 
